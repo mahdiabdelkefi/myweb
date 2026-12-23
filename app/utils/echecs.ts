@@ -66,6 +66,42 @@ export const PUZZLES: ChessPuzzle[] = [
     explanation:
       'e5 attaque à la fois le cavalier en d6 et la tour en f6. Les Noirs ne peuvent sauver qu’une des deux pièces.',
   },
+  {
+    id: 'double-tour',
+    title: 'Le cavalier voit deux tours',
+    objective: 'Blancs à jouer : gagne une tour.',
+    rows: [
+      '......k.',
+      '..r.....',
+      '.....r..',
+      '........',
+      '........',
+      '....N...',
+      '........',
+      '.......K',
+    ],
+    solution: { from: 'e3', to: 'd5' },
+    explanation:
+      'Nd5 attaque en même temps les tours en c7 et f6. Les Noirs ne peuvent en sauver qu’une, et Nxc7 ou Nxf6 gagne l’autre.',
+  },
+  {
+    id: 'dame-diagonale',
+    title: 'La dame fourche le roi et la tour',
+    objective: 'Blancs à jouer : gagne la tour noire.',
+    rows: [
+      'r.....k.',
+      '........',
+      '........',
+      '........',
+      '........',
+      '........',
+      '........',
+      '...Q...K',
+    ],
+    solution: { from: 'd1', to: 'd5' },
+    explanation:
+      'Dd5+ donne échec au roi en g8 par la diagonale et attaque la tour en a8. Après la fuite du roi, Dxa8 gagne la tour.',
+  },
 ]
 
 export const FILES = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h']
