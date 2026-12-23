@@ -10,6 +10,11 @@ const experiences = [
     title: 'Frappe rim',
     description: 'Tape le bonhomme. Assez fort, il tombe K.O. ; sinon, il rit de toi.',
   },
+  {
+    to: '/echecs',
+    title: 'Puzzles d’échecs',
+    description: 'Un exercice différent à chaque visite. Trouve le bon coup des Blancs.',
+  },
 ]
 </script>
 
