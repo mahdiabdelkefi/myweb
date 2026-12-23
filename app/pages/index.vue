@@ -5,6 +5,11 @@ const experiences = [
     title: 'Test de réflexes',
     description: 'Clique dès que l’écran devient vert. Mesure ton temps en millisecondes.',
   },
+  {
+    to: '/frappe',
+    title: 'Frappe rim',
+    description: 'Tape le bonhomme. Assez fort, il tombe K.O. ; sinon, il rit de toi.',
+  },
 ]
 </script>
 
